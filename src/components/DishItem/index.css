@@ -1,0 +1,25 @@
+.dish-item {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #d3d3d3;
+  padding: 20px;
+  margin: 20px;
+}
+
+.dish-details {
+  flex-grow: 1;
+}
+
+.controller {
+  display: flex;
+  align-items: center;
+}
+
+.controller button {
+  margin: 10px;
+}
+
+.dish-image {
+  width: 120px;
+  height: 120px;
+}

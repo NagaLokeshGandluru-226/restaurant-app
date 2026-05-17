@@ -1,0 +1,32 @@
+.tabs-container {
+  display: flex;
+  overflow-x: auto;
+  padding-left: 0;
+}
+
+.tab-item {
+  list-style-type: none;
+}
+
+.tab-button {
+  background-color: transparent;
+  border: none;
+  padding: 16px;
+  cursor: pointer;
+}
+
+.active-tab {
+  border-bottom: 2px solid red;
+}
+
+.dishes-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.loader-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
